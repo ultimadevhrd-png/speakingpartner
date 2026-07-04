@@ -1,0 +1,9 @@
+{
+  "name": "speaking-partner-app",
+  "version": "1.0.0",
+  "description": "Speaking Partner Dashboard",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {}
+}
